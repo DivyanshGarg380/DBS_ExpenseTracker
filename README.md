@@ -1,5 +1,9 @@
 # Smart Student Budget and Expense Analytics System
 
+## Contributors:
+* Divyansh Garg
+* [Aayush Kumar Singh](https://github.com/AayushCodes-28)
+
 ## Overview
 
 The Smart Student Budget and Expense Analytics System is a full-stack web application designed to help students track their daily expenses, manage budgets, and analyze their spending patterns. The system provides real-time insights into financial behavior through structured data storage, automated alerts, and analytical dashboards.
